@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+node_modules/
+yousuu.sqlite
+*.sqlite
+*.db
+.env
+.env.*
